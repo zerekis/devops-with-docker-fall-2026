@@ -1,0 +1,4 @@
+https://simple-web-service-latest.onrender.com
+
+I deployed the public Docker image devopsdockeruh/simple-web-service:latest to Render as a Web Service.
+Configured the Docker command as "/usr/src/app/server server" to start the application in server mode and set(ENV) the service port to 8080.
